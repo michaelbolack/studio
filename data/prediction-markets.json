@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "status": "published",
-  "generatedAt": "2026-12-19T16:02:59.324751Z",
+  "generatedAt": "2026-12-20T16:19:36.586126Z",
   "sourceAttribution": [
     {
       "sourceId": "kalshi",
@@ -41,19 +41,19 @@
           "bidPct": 22.0,
           "askPct": 23.0,
           "lastTradePct": 23.0,
-          "volumeContracts": 15016880.42,
-          "volume24hContracts": 21334.83,
-          "openInterestContracts": 6793986.98
+          "volumeContracts": 15045875.21,
+          "volume24hContracts": 28945.33,
+          "openInterestContracts": 6813669.94
         },
         {
           "ticker": "KXPRESNOMD-28-GN",
           "label": "Gavin Newsom",
           "bidPct": 12.0,
           "askPct": 13.0,
-          "lastTradePct": 12.0,
-          "volumeContracts": 14202001.73,
-          "volume24hContracts": 20502.02,
-          "openInterestContracts": 6697362.85
+          "lastTradePct": 13.0,
+          "volumeContracts": 14227516.03,
+          "volume24hContracts": 25478.07,
+          "openInterestContracts": 6702729.68
         },
         {
           "ticker": "KXPRESNOMD-28-PB",
@@ -61,9 +61,9 @@
           "bidPct": 8.0,
           "askPct": 8.0,
           "lastTradePct": 8.0,
-          "volumeContracts": 9450599.59,
-          "volume24hContracts": 18516.4,
-          "openInterestContracts": 6297800.29
+          "volumeContracts": 9477814.89,
+          "volume24hContracts": 27215.3,
+          "openInterestContracts": 6290549.54
         }
       ]
     },
@@ -79,22 +79,22 @@
         {
           "ticker": "KXPRESNOMR-28-JDV",
           "label": "J.D. Vance",
-          "bidPct": 31.0,
-          "askPct": 32.0,
-          "lastTradePct": 32.0,
-          "volumeContracts": 8298642.85,
-          "volume24hContracts": 92772.34,
-          "openInterestContracts": 4172188.94
+          "bidPct": 30.0,
+          "askPct": 31.0,
+          "lastTradePct": 30.0,
+          "volumeContracts": 8578987.64,
+          "volume24hContracts": 280315.52,
+          "openInterestContracts": 4266507.63
         },
         {
           "ticker": "KXPRESNOMR-28-MR",
           "label": "Marco Rubio",
           "bidPct": 20.0,
           "askPct": 21.0,
-          "lastTradePct": 21.0,
-          "volumeContracts": 8831117.21,
-          "volume24hContracts": 58966.4,
-          "openInterestContracts": 4186648.17
+          "lastTradePct": 20.0,
+          "volumeContracts": 8865615.0,
+          "volume24hContracts": 34382.9,
+          "openInterestContracts": 4204861.33
         },
         {
           "ticker": "KXPRESNOMR-28-RDS",
@@ -102,9 +102,9 @@
           "bidPct": 15.0,
           "askPct": 16.0,
           "lastTradePct": 16.0,
-          "volumeContracts": 5668595.11,
-          "volume24hContracts": 8574.96,
-          "openInterestContracts": 3008518.08
+          "volumeContracts": 5675527.74,
+          "volume24hContracts": 6932.63,
+          "openInterestContracts": 3013667.42
         }
       ]
     },
@@ -122,10 +122,10 @@
           "label": "Jon Ossoff",
           "bidPct": 15.0,
           "askPct": 16.0,
-          "lastTradePct": 15.0,
-          "volumeContracts": 7674187.02,
-          "volume24hContracts": 8656.09,
-          "openInterestContracts": 3777875.51
+          "lastTradePct": 16.0,
+          "volumeContracts": 7711050.97,
+          "volume24hContracts": 36863.95,
+          "openInterestContracts": 3795905.92
         },
         {
           "ticker": "KXPRESPERSON-28-MRUB",
@@ -133,9 +133,9 @@
           "bidPct": 10.0,
           "askPct": 10.0,
           "lastTradePct": 10.0,
-          "volumeContracts": 7221329.85,
-          "volume24hContracts": 21321.69,
-          "openInterestContracts": 3445268.99
+          "volumeContracts": 7284277.37,
+          "volume24hContracts": 62947.52,
+          "openInterestContracts": 3445270.08
         },
         {
           "ticker": "KXPRESPERSON-28-JVAN",
@@ -143,9 +143,9 @@
           "bidPct": 9.0,
           "askPct": 9.0,
           "lastTradePct": 9.0,
-          "volumeContracts": 6488150.2,
-          "volume24hContracts": 10960.34,
-          "openInterestContracts": 3007547.41
+          "volumeContracts": 6498473.79,
+          "volume24hContracts": 10323.59,
+          "openInterestContracts": 3016748.77
         }
       ]
     },
@@ -159,24 +159,24 @@
       "resolutionSummary": "Resolves according to the Democratic Party's official 2028 vice-presidential nomination.",
       "outcomes": [
         {
-          "ticker": "KXVPRESNOMD-28-GW",
-          "label": "Gretchen Whitmer",
-          "bidPct": 9.0,
-          "askPct": 10.0,
-          "lastTradePct": 10.0,
-          "volumeContracts": 305316.8,
-          "volume24hContracts": 134.21,
-          "openInterestContracts": 149179.93
-        },
-        {
           "ticker": "KXVPRESNOMD-28-PB",
           "label": "Pete Buttigieg",
           "bidPct": 8.0,
           "askPct": 8.0,
           "lastTradePct": 8.0,
-          "volumeContracts": 191799.25,
-          "volume24hContracts": 904.46,
-          "openInterestContracts": 135097.15
+          "volumeContracts": 195883.88,
+          "volume24hContracts": 4023.64,
+          "openInterestContracts": 136024.3
+        },
+        {
+          "ticker": "KXVPRESNOMD-28-GW",
+          "label": "Gretchen Whitmer",
+          "bidPct": 7.0,
+          "askPct": 8.0,
+          "lastTradePct": 8.0,
+          "volumeContracts": 310156.84,
+          "volume24hContracts": 4840.04,
+          "openInterestContracts": 151148.04
         },
         {
           "ticker": "KXVPRESNOMD-28-ESLO",
@@ -184,9 +184,9 @@
           "bidPct": 6.0,
           "askPct": 6.0,
           "lastTradePct": 6.0,
-          "volumeContracts": 217153.57,
-          "volume24hContracts": 100.0,
-          "openInterestContracts": 155176.53
+          "volumeContracts": 217424.59,
+          "volume24hContracts": 271.02,
+          "openInterestContracts": 155170.02
         }
       ]
     },
@@ -202,12 +202,22 @@
         {
           "ticker": "KXVPRESNOMR-28-MR",
           "label": "Marco Rubio",
-          "bidPct": 15.0,
-          "askPct": 16.0,
-          "lastTradePct": 15.0,
-          "volumeContracts": 387505.94,
-          "volume24hContracts": 170.76,
-          "openInterestContracts": 181854.58
+          "bidPct": 16.0,
+          "askPct": 17.0,
+          "lastTradePct": 17.0,
+          "volumeContracts": 387762.36,
+          "volume24hContracts": 189.6,
+          "openInterestContracts": 182097.4
+        },
+        {
+          "ticker": "KXVPRESNOMR-28-KB",
+          "label": "Katie Britt",
+          "bidPct": 8.0,
+          "askPct": 9.0,
+          "lastTradePct": 9.0,
+          "volumeContracts": 102928.99,
+          "volume24hContracts": 880.0,
+          "openInterestContracts": 94788.29
         },
         {
           "ticker": "KXVPRESNOMR-28-SHS",
@@ -215,19 +225,9 @@
           "bidPct": 8.0,
           "askPct": 8.0,
           "lastTradePct": 8.0,
-          "volumeContracts": 178241.36,
-          "volume24hContracts": 222.71,
-          "openInterestContracts": 114981.59
-        },
-        {
-          "ticker": "KXVPRESNOMR-28-KB",
-          "label": "Katie Britt",
-          "bidPct": 8.0,
-          "askPct": 8.0,
-          "lastTradePct": 8.0,
-          "volumeContracts": 102048.99,
-          "volume24hContracts": 120.82,
-          "openInterestContracts": 93908.29
+          "volumeContracts": 178306.57,
+          "volume24hContracts": 65.21,
+          "openInterestContracts": 115041.8
         }
       ]
     },
@@ -243,32 +243,32 @@
         {
           "ticker": "KX2028DRUN-28-JPRI",
           "label": "J.B. Pritzker",
-          "bidPct": 97.0,
-          "askPct": 99.0,
-          "lastTradePct": 96.0,
-          "volumeContracts": 45443.67,
-          "volume24hContracts": 423.75,
-          "openInterestContracts": 22441.31
+          "bidPct": 99.0,
+          "askPct": 100.0,
+          "lastTradePct": 100.0,
+          "volumeContracts": 45807.13,
+          "volume24hContracts": 363.46,
+          "openInterestContracts": 22452.31
         },
         {
           "ticker": "KX2028DRUN-28-ABES",
           "label": "Andy Beshear",
-          "bidPct": 97.0,
+          "bidPct": 96.0,
           "askPct": 99.0,
           "lastTradePct": 99.0,
-          "volumeContracts": 16230.52,
-          "volume24hContracts": 360.96,
-          "openInterestContracts": 7650.27
+          "volumeContracts": 16237.04,
+          "volume24hContracts": 6.52,
+          "openInterestContracts": 7654.75
         },
         {
-          "ticker": "KX2028DRUN-28-RKHA",
-          "label": "Ro Khanna",
-          "bidPct": 94.0,
-          "askPct": 97.0,
-          "lastTradePct": 93.0,
-          "volumeContracts": 59637.5,
-          "volume24hContracts": 14.12,
-          "openInterestContracts": 29539.42
+          "ticker": "KX2028DRUN-28-PBUT",
+          "label": "Pete Buttigieg",
+          "bidPct": 95.0,
+          "askPct": 96.0,
+          "lastTradePct": 96.0,
+          "volumeContracts": 24407.54,
+          "volume24hContracts": 2.08,
+          "openInterestContracts": 11891.16
         }
       ]
     },
@@ -284,32 +284,32 @@
         {
           "ticker": "KX2028RRUN-28-RDES",
           "label": "Ron DeSantis",
-          "bidPct": 89.0,
-          "askPct": 92.0,
-          "lastTradePct": 92.0,
-          "volumeContracts": 65238.11,
-          "volume24hContracts": 1053.78,
-          "openInterestContracts": 28687.83
-        },
-        {
-          "ticker": "KX2028RRUN-28-TCRU",
-          "label": "Ted Cruz",
-          "bidPct": 77.0,
-          "askPct": 79.0,
-          "lastTradePct": 80.0,
-          "volumeContracts": 39435.7,
-          "volume24hContracts": 6.7,
-          "openInterestContracts": 14986.6
+          "bidPct": 88.0,
+          "askPct": 90.0,
+          "lastTradePct": 90.0,
+          "volumeContracts": 65474.36,
+          "volume24hContracts": 236.25,
+          "openInterestContracts": 28747.22
         },
         {
           "ticker": "KX2028RRUN-28-JMCE",
           "label": "John McEntee",
-          "bidPct": 77.0,
-          "askPct": 78.0,
-          "lastTradePct": 78.0,
-          "volumeContracts": 67514.77,
-          "volume24hContracts": 135.35,
-          "openInterestContracts": 27594.49
+          "bidPct": 83.0,
+          "askPct": 86.0,
+          "lastTradePct": 86.0,
+          "volumeContracts": 79293.48,
+          "volume24hContracts": 11565.94,
+          "openInterestContracts": 34168.65
+        },
+        {
+          "ticker": "KX2028RRUN-28-JVAN",
+          "label": "J.D. Vance",
+          "bidPct": 78.0,
+          "askPct": 79.0,
+          "lastTradePct": 79.0,
+          "volumeContracts": 134607.3,
+          "volume24hContracts": 2119.41,
+          "openInterestContracts": 72253.36
         }
       ]
     },
@@ -327,30 +327,30 @@
           "label": "Jon Ossoff defeats JD Vance",
           "bidPct": 7.0,
           "askPct": 8.0,
-          "lastTradePct": 9.0,
-          "volumeContracts": 54124.01,
-          "volume24hContracts": 3089.7,
-          "openInterestContracts": 35831.67
+          "lastTradePct": 8.0,
+          "volumeContracts": 54870.68,
+          "volume24hContracts": 746.67,
+          "openInterestContracts": 36557.46
+        },
+        {
+          "ticker": "KXPRESOUTCOME-28NOV07-JOSSMRUBD",
+          "label": "Jon Ossoff defeats Marco Rubio",
+          "bidPct": 4.0,
+          "askPct": 5.0,
+          "lastTradePct": 6.0,
+          "volumeContracts": 35124.96,
+          "volume24hContracts": 994.16,
+          "openInterestContracts": 26294.58
         },
         {
           "ticker": "KXPRESOUTCOME-28NOV07-GNEWJVAND",
           "label": "Gavin Newsom defeats JD Vance",
           "bidPct": 3.0,
-          "askPct": 5.0,
-          "lastTradePct": 5.0,
-          "volumeContracts": 30798.99,
-          "volume24hContracts": 434.8,
-          "openInterestContracts": 16420.03
-        },
-        {
-          "ticker": "KXPRESOUTCOME-28NOV07-JOSSMRUBD",
-          "label": "Jon Ossoff defeats Marco Rubio",
-          "bidPct": 3.0,
           "askPct": 4.0,
           "lastTradePct": 5.0,
-          "volumeContracts": 34130.8,
-          "volume24hContracts": 0.0,
-          "openInterestContracts": 26124.42
+          "volumeContracts": 31380.32,
+          "volume24hContracts": 581.33,
+          "openInterestContracts": 17001.36
         }
       ]
     },
@@ -367,11 +367,21 @@
           "ticker": "KXPRESMATCHUP-28NOV07-JOSSJVAN",
           "label": "Jon Ossoff v. JD Vance",
           "bidPct": 8.0,
-          "askPct": 10.0,
-          "lastTradePct": 9.0,
-          "volumeContracts": 50156.93,
-          "volume24hContracts": 0.0,
-          "openInterestContracts": 36626.46
+          "askPct": 9.0,
+          "lastTradePct": 10.0,
+          "volumeContracts": 50924.16,
+          "volume24hContracts": 767.23,
+          "openInterestContracts": 37164.27
+        },
+        {
+          "ticker": "KXPRESMATCHUP-28NOV07-JOSSMRUB",
+          "label": "Jon Ossoff v. Marco Rubio",
+          "bidPct": 6.0,
+          "askPct": 8.0,
+          "lastTradePct": 8.0,
+          "volumeContracts": 52770.97,
+          "volume24hContracts": 786.32,
+          "openInterestContracts": 39191.39
         },
         {
           "ticker": "KXPRESMATCHUP-28NOV07-GNEWJVAN",
@@ -379,19 +389,9 @@
           "bidPct": 6.0,
           "askPct": 7.0,
           "lastTradePct": 6.0,
-          "volumeContracts": 96543.41,
-          "volume24hContracts": 0.0,
-          "openInterestContracts": 47211.36
-        },
-        {
-          "ticker": "KXPRESMATCHUP-28NOV07-JOSSMRUB",
-          "label": "Jon Ossoff v. Marco Rubio",
-          "bidPct": 4.0,
-          "askPct": 7.0,
-          "lastTradePct": 5.0,
-          "volumeContracts": 51984.65,
-          "volume24hContracts": 0.0,
-          "openInterestContracts": 38827.72
+          "volumeContracts": 96643.96,
+          "volume24hContracts": 100.55,
+          "openInterestContracts": 47168.21
         }
       ]
     },
@@ -410,19 +410,19 @@
           "bidPct": 68.0,
           "askPct": 69.0,
           "lastTradePct": 69.0,
-          "volumeContracts": 666309.57,
-          "volume24hContracts": 469.57,
-          "openInterestContracts": 392254.05
+          "volumeContracts": 667686.14,
+          "volume24hContracts": 1376.57,
+          "openInterestContracts": 392465.22
         },
         {
           "ticker": "KXPRESPARTY-2028-R",
           "label": "Republican party",
-          "bidPct": 30.0,
-          "askPct": 31.0,
-          "lastTradePct": 30.0,
-          "volumeContracts": 488838.37,
-          "volume24hContracts": 2620.99,
-          "openInterestContracts": 265021.98
+          "bidPct": 31.0,
+          "askPct": 32.0,
+          "lastTradePct": 31.0,
+          "volumeContracts": 490357.36,
+          "volume24hContracts": 1518.99,
+          "openInterestContracts": 266523.97
         }
       ]
     },
@@ -438,12 +438,12 @@
         {
           "ticker": "POWER-28-DH-DS-DP",
           "label": "Democratic Sweep",
-          "bidPct": 64.0,
-          "askPct": 66.0,
-          "lastTradePct": 66.0,
-          "volumeContracts": 184007.76,
-          "volume24hContracts": 35.09,
-          "openInterestContracts": 106929.41
+          "bidPct": 66.0,
+          "askPct": 67.0,
+          "lastTradePct": 67.0,
+          "volumeContracts": 184233.1,
+          "volume24hContracts": 225.34,
+          "openInterestContracts": 107053.72
         },
         {
           "ticker": "POWER-28-DH-DS-RP",
@@ -451,9 +451,9 @@
           "bidPct": 11.0,
           "askPct": 12.0,
           "lastTradePct": 11.0,
-          "volumeContracts": 49376.18,
-          "volume24hContracts": 105.26,
-          "openInterestContracts": 26632.13
+          "volumeContracts": 49611.84,
+          "volume24hContracts": 235.66,
+          "openInterestContracts": 26867.79
         },
         {
           "ticker": "POWER-28-RH-RS-RP",
@@ -481,10 +481,10 @@
           "label": "Democratic by 9.0% or more",
           "bidPct": 26.0,
           "askPct": 27.0,
-          "lastTradePct": 28.0,
-          "volumeContracts": 224492.23,
-          "volume24hContracts": 15177.19,
-          "openInterestContracts": 69611.02
+          "lastTradePct": 26.0,
+          "volumeContracts": 224493.23,
+          "volume24hContracts": 1.0,
+          "openInterestContracts": 69610.02
         },
         {
           "ticker": "POPVOTEMOV-28NOV07-DEM700T799",
